@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Student Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>My Expense Tracker</h1>
+            <p>Manage your money, build better habits!</p>
+        </header>
+
+        <!-- Dashboard Cards -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Balance</h3>
+                <h2 id="balance">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Income</h3>
+                <h2 id="income">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <h2 id="expenses">₹0</h2>
+            </div>
+
+        </section>
+
+        <!-- Add Transaction -->
+        <section class="transaction-section">
+
+            <h2>Add New Transaction</h2>
+
+            <form id="expense-form">
+
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="Enter description"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+
+                <select id="type">
+                    <option value="expense">Expense</option>
+                    <option value="income">Income</option>
+                </select>
+
+                <select id="category">
+                    <option value="Food">Food</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Education">Education</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit">Add Transaction</button>
+
+            </form>
+
+        </section>
+        <!-- BUDGET PLANNER -->
+<section class="transaction-section">
+    <h2>My Spending Budget</h2>
+
+    <input
+        type="number"
+        id="budget-input"
+        placeholder="Enter your spending limit"
+    >
+
+    <button id="set-budget">
+        Set Budget
+    </button>
+
+    <h3 id="budget-status">
+        Set your budget to get started!
+    </h3>
+</section>
+
+        <!-- Transaction History -->
+        <section class="history">
+
+            <h2>Transaction History</h2>
+
+            <ul id="transaction-list">
+                <li>No transactions yet.</li>
+            </ul>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
